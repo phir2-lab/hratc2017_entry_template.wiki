@@ -1,0 +1,1 @@
+Welcome to the hratc2014_entry_template wiki!
