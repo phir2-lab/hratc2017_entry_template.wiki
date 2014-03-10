@@ -51,3 +51,5 @@ if(!finished_before_timeout)
     ROS_BREAK();
 }
 ```
+
+And that's it! You can now control the pan and tilt module! If you would like to run a threaded action client you can learn how do to that on [this](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionClient%28Threaded%29) tutorial.
