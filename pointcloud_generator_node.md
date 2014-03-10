@@ -13,6 +13,7 @@ actionlib::SimpleActionClient<control_msgs::FollowJointTrajectoryAction> tilt_ac
 ROS_INFO("PointCloud Generator -- Waiting for tilt action server to start...");
 tilt_ac.waitForServer();
 ROS_INFO("PointCloud Generator -- Got it!");'
+```
 
 The goals are sent using a control_msgs/FollowJointTrajectoryGoal message:
 
