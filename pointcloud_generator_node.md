@@ -12,7 +12,7 @@ We start by subscribing to the action server that controls the pan and tilt modu
 actionlib::SimpleActionClient<control_msgs::FollowJointTrajectoryAction> tilt_ac("/ptu_d46_controller/follow_joint_trajectory", true);
 ROS_INFO("PointCloud Generator -- Waiting for tilt action server to start...");
 tilt_ac.waitForServer();
-ROS_INFO("PointCloud Generator -- Got it!");'
+ROS_INFO("PointCloud Generator -- Got it!");
 ```
 
 The goals are sent using a control_msgs/FollowJointTrajectoryGoal message:
@@ -35,4 +35,4 @@ goal.goal_tolerance[0].position = 0.01;
 goal.goal_tolerance[1].name = "ptu_d46_tilt_joint";
 goal.goal_tolerance[1].position = 0.01;
 goal.goal_time_tolerance = ros::Duration(0.5);
-
+```
