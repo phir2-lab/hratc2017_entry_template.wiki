@@ -8,7 +8,8 @@ With the simulator running:
 ### Source code
 We start by subscribing to the action server that controls the pan and tilt module:
 
-`actionlib::SimpleActionClient<control_msgs::FollowJointTrajectoryAction> tilt_ac("/ptu_d46_controller/follow_joint_trajectory", true);
+```cpp
+actionlib::SimpleActionClient<control_msgs::FollowJointTrajectoryAction> tilt_ac("/ptu_d46_controller/follow_joint_trajectory", true);
     ROS_INFO("PointCloud Generator -- Waiting for tilt action server to start...");
     tilt_ac.waitForServer();
-    ROS_INFO("PointCloud Generator -- Got it!");`
+    ROS_INFO("PointCloud Generator -- Got it!");
