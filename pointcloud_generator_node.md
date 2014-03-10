@@ -36,3 +36,18 @@ goal.goal_tolerance[1].name = "ptu_d46_tilt_joint";
 goal.goal_tolerance[1].position = 0.01;
 goal.goal_time_tolerance = ros::Duration(0.5);
 ```
+
+You then send the goal and wait for a reply from the action server:
+
+```cpp
+tilt_ac.sendGoal(goal);
+
+// Wait for the action to return
+bool finished_before_timeout = tilt_ac.waitForResult(ros::Duration(timeout));
+
+if(!finished_before_timeout)
+{
+    ROS_FATAL("PointCloud Generator -- Unable to move the laser to the start position!");
+    ROS_BREAK();
+}
+```
