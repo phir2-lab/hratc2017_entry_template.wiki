@@ -5,6 +5,28 @@ With the simulator running:
 
 `$ roslaunch hratc2014_entry_node pointcloud_generator.launch`
 
+A [launch](http://wiki.ros.org/roslaunch) file allows us to start more than one node at once. If you open the pointcloud_generator.launch file you'll notice that two nodes are being launched:
+```
+<launch>
+
+	<!-- Laser Assembler - Converts laser scans to a PointCloud2 message using the pan and tilt unit -->
+  	<node type="laser_scan_assembler" pkg="laser_assembler" name="laser_scan_assembler" output="screen">
+    		<param name="max_scans" type="int" value="100" />
+    		<param name="fixed_frame" type="string" value="base_link" />
+  	</node>
+
+	<!-- PointCloud Generator - Tilts the laser and generates PointCloids -->
+  	<node type="pointcloud_generator_node" pkg="hratc2014_entry_template" name="pointcloud_generator" output="screen">
+		<param name="lower_tilt" value="0.0" />
+		<param name="upper_tilt" value="0.5" />
+		<param name="tilt_speed" value="0.4" />
+	</node>
+
+</launch>
+```
+
+In this case we are launching not only the example code discusses here, but we are also starting the laser_scan_assembler node, which is what we are using to create a 3D point cloud! Also note how to use the launch file to send parameters to the nodes.
+
 ### Source code
 We start by subscribing to the action server that controls the pan and tilt module, we will be using a [FollowJointTrajectory](http://docs.ros.org/api/control_msgs/html/action/FollowJointTrajectory.html) action:
 
