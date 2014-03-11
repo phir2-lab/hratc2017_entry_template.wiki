@@ -1,6 +1,9 @@
-This sample code uses a function called KeyCheck(stdscr) to handle key press events. ‘Esc’ escapes the system, the arrow keys move forward, backward and also turn the robot. By pressing the spacebar, the robot stops. When you press ‘x’ you set a mine position. There are many other possibilities for this code, explore it.
+This example is designed to guide you through the system capabilities. Thus it was made as plain as possible. This is not meant to be a complete and exhaustive tutorial. We are going to illustrate some of the basic features of the system using a sample code in python. There are snippets of code for most of the system capabilities in this package.
 
-We import rospy (http://wiki.ros.org/rospy), a library for accessing ROS using python. We also use curses (http://docs.python.org/2/library/curses.html), a library for manipulating the terminal output. This is done in the function showStats(). Nonetheless, you can use any library of choice as long as it can be installed in the system (see the specifications in Section 1).  
+### Overview
+This sample code uses a function called `KeyCheck(stdscr)` to handle key press events. Esc escapes the system, the arrow keys move forward, backward and also turn the robot. By pressing the spacebar, the robot stops. When you press x you set a mine position. There are many other possibilities for this code, explore it!
+
+We import [rospy](http://wiki.ros.org/rospy), a library for accessing ROS using python. We also use [curses](http://docs.python.org/2/library/curses.html), a library for manipulating the terminal output. This is done in the function `showStats()`. Nonetheless, you can use any library of choice as long as it can be installed in the system.  
 
 In the main function, we start rospy and subscribe to listen to our desired topics
   ...
