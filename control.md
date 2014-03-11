@@ -6,7 +6,7 @@ With the simulator running:
 `$ rosrun hratc2014_entry_template control`
 
 ### Source code
-This sample code uses a function called `KeyCheck(stdscr)` to handle key press events. Esc escapes the system, the arrow keys move forward, backward and also turn the robot. By pressing the spacebar, the robot stops. When you press x you set a mine position. There are many other possibilities for this code, explore it!
+This sample code uses a function called `KeyCheck(stdscr)` to handle key press events. ‘Esc’ escapes the system, the arrow keys move forward, backward and also turn the robot. By pressing the spacebar, the robot stops. When you press ‘x’ you set a mine position. There are many other possibilities for this code, explore it.
 
 We import [rospy](http://wiki.ros.org/rospy), a library for accessing ROS using python. We also use [curses](http://docs.python.org/2/library/curses.html), a library for manipulating the terminal output. This is done in the function `showStats()`. Nonetheless, you can use any library of choice as long as it can be installed in the system.  
 
