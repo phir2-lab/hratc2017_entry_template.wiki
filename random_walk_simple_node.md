@@ -19,7 +19,40 @@ We start by defining a `ros::Publisher` to send velocity commands to the robot a
     odom_sub_ = n_.subscribe("odom", 10, &Robot::odomCallback, this);
 ```
 
+Sending velocity commands to the Husky is very easy (keep in mind that you should keep publishing commands even if they don't change, otherwise the Husky will stop, it's a safety thing!):
+```cpp
+void Robot::setSpeed(double linear_speed, double angular_speed)
+{
+    geometry_msgs::Twist msg;
+    msg.linear.x = linear_speed;
+    msg.angular.z = angular_speed;
+    cmd_vel_pub_.publish(msg);
+}
+```
 
+The same goes for reading data from the laser, it this case we are just looking for the smallest laser reading to determine if there is an obstacle present or not: 
+```cpp
+void Robot::laserCallback(const sensor_msgs::LaserScan::ConstPtr& msg)
+{
+    std::vector<float> ranges(msg->ranges.begin(), msg->ranges.end());
+    std::vector<float>::iterator range_it = std::min_element(ranges.begin(), ranges.end());
+
+    //ROS_INFO("Smallest range is %lf", *range_it);
+
+    if(*range_it < min_range_) obstacle_ = true;
+    else obstacle_ = false;
+}
+```
+
+And getting the odometry of the robot is a walk in the park:
+```cpp
+void Robot::odomCallback(const nav_msgs::Odometry::ConstPtr& msg)
+{
+    x_ = msg->pose.pose.position.x;
+    y_ = msg->pose.pose.position.y;
+    yaw_ = tf::getYaw(msg->pose.pose.orientation);
+}
+```
 
 ### Compiling the software
 We need to tell ROS that we want to generate a new executable file on the CMakeLists.txt file:
