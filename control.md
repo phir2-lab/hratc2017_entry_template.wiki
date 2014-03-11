@@ -32,7 +32,7 @@ leftCamFrame = CompressedImage()
 rightCamFrame = CompressedImage()
 ```
 
-Note: We use CompressedImage since it may reduce wireless bandwidth usage.
+**Note:** We use CompressedImage since it may reduce wireless bandwidth usage.
 
 Then, all you need to do is writing a callback function to extract data from the system. For the cameras, you get the current frame from the following callback function:
 ```python
@@ -88,6 +88,6 @@ Then, you need to state where you have found a land mine - publishing in this to
 pubMine.publish(pose)
 ```
 
-TIP: You need to set true mine positions - avoid false positives and false negatives. Avoid stepping over mines, mainly if it is one whose position is already known!
+**TIP:** You need to set true mine positions - avoid false positives and false negatives. Avoid stepping over mines, mainly if it is one whose position is already known!
 
 The information above covers the basic steps to retrieve data from the HRATC 2014 framework and also to control the movements of the robot.
