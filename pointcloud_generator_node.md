@@ -51,5 +51,21 @@ if(!finished_before_timeout)
     ROS_BREAK();
 }
 ```
+### Compiling the software
+We need to tell ROS that we want to generate a new executable file on the CMakeLists.txt file:
+```
+add_executable(pointcloud_generator_node examples/cpp/pointcloud_generator.cpp)
+```
+We also need to link any necessary libraries agains our newly created node.
+```
+target_link_libraries(pointcloud_generator_node ${catkin_LIBRARIES})
+```
+
+After that we just need to compile everything!
+```
+$ roscd
+$ cd ..
+$ catkin_make
+```
 
 And that's it! You can now control the pan and tilt module! If you would like to run a threaded action client you can learn how do to that on [this](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionClient%28Threaded%29) tutorial.
