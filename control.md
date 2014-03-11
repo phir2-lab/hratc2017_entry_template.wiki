@@ -3,7 +3,7 @@ This example is designed to guide you through the system capabilities. Thus it w
 ### How to run this node?
 With the simulator running:
 
-`$ rosrun hratc2014_entry_template control`
+`$ rosrun hratc2014_entry_template control.py`
 
 ### Source code
 This sample code uses a function called `KeyCheck(stdscr)` to handle key press events. ‘Esc’ escapes the system, the arrow keys move forward, backward and also turn the robot. By pressing the spacebar, the robot stops. When you press ‘x’ you set a mine position. There are many other possibilities for this code, explore it.
