@@ -6,13 +6,15 @@ This sample code uses a function called `KeyCheck(stdscr)` to handle key press e
 We import [rospy](http://wiki.ros.org/rospy), a library for accessing ROS using python. We also use [curses](http://docs.python.org/2/library/curses.html), a library for manipulating the terminal output. This is done in the function `showStats()`. Nonetheless, you can use any library of choice as long as it can be installed in the system.  
 
 In the main function, we start rospy and subscribe to listen to our desired topics
-  ...
-   rospy.Subscriber("/coils", Coil, receiveCoilSignal)
-  ...
+```python
+rospy.Subscriber("/coils", Coil, receiveCoilSignal)
+```
 After that, we start our control thread and spin the rospy loop in different threads.
-    #Starting curses and ROS
-    Thread(target = StartControl).start()
-    Thread(target = spin).start()
+```python
+#Starting curses and ROS
+Thread(target = StartControl).start()
+Thread(target = spin).start()
+```
 
 We also import the ROS message types we want from the framework and initialize the variables used to extract data from the robot. For instance, the following code initializes the types of messages for metal detector coil information and the frames for both cameras of the robot (left and right). 
 #Metal detector data
