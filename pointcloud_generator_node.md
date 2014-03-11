@@ -51,6 +51,7 @@ if(!finished_before_timeout)
     ROS_BREAK();
 }
 ```
+
 ### Compiling the software
 We need to tell ROS that we want to generate a new executable file on the CMakeLists.txt file:
 ```
