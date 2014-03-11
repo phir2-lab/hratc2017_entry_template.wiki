@@ -6,7 +6,13 @@ With the simulator running:
 `$ rosrun hratc2014_entry_template sweep_node`
 
 ### Source code
-Todo...
+We start by creating the action client:
+```cpp
+    actionlib::SimpleActionClient<control_msgs::FollowJointTrajectoryAction> ac("/arm_controller/follow_joint_trajectory", true);
+    ROS_INFO("Sweep -- Waiting for the action server to start...");
+    ac.waitForServer();
+    ROS_INFO("Sweep -- Got it!");
+```
 
 ### Compiling the software
 We need to tell ROS that we want to generate a new executable file on the CMakeLists.txt file:
