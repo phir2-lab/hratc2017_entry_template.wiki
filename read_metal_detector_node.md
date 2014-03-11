@@ -104,3 +104,5 @@ $ roscd
 $ cd ..
 $ catkin_make
 ```
+
+And that's it! You can use this technique to other sensors as well!
