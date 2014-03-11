@@ -70,3 +70,5 @@ $ catkin_make
 ```
 
 And that's it! You can now control the pan and tilt module! If you would like to run a threaded action client you can learn how do to that on [this](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionClient%28Threaded%29) tutorial.
+
+Controlling the arm is similar. You can also control both actuators without the use of an action client, by simply publishing on a command topic. The random walk examples have further information on this topic.
