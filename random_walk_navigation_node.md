@@ -7,3 +7,20 @@ With the simulator running:
 
 ### Source code
 Todo...
+
+### Compiling the software
+We need to tell ROS that we want to generate a new executable file on the CMakeLists.txt file:
+```
+add_executable(random_walk_navigation_node examples/cpp/random_walk_navigation.cpp)
+```
+We also need to link any necessary libraries agains our newly created node.
+```
+target_link_libraries(random_walk_navigation_node ${catkin_LIBRARIES})
+```
+
+After that we just need to compile everything!
+```
+$ roscd
+$ cd ..
+$ catkin_make
+```
