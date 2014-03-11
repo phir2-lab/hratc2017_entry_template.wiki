@@ -14,5 +14,5 @@ The cpp examples are:
 * [sweep_node](sweep_node) - In this example we show how to sweep the arm of the husky using the action server.
 
 The py examples are:
-* control - Todo...
+* [control](control) - Todo...
 * control_nocamera - Same as above but without the cameras.
