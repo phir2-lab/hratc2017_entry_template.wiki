@@ -54,6 +54,29 @@ void Robot::odomCallback(const nav_msgs::Odometry::ConstPtr& msg)
 }
 ```
 
+Finnaly there is a small snippet of code at the start of the `main()` function that shows how to control the pan and tilt unit without an action server. Something similar can be accomplished for the arm:
+```cpp
+    // Lets just make sure the laser is on the upright position, otherwise we might see the arm as an obstacle!
+    ros::Publisher ptu_d46_pub = n.advertise<trajectory_msgs::JointTrajectory>("/ptu_d46_controller/command", 10);
+
+    trajectory_msgs::JointTrajectory msg;
+    msg.header.stamp = ros::Time::now();
+    msg.points.resize(1);
+    msg.joint_names.push_back("ptu_d46_pan_joint");
+    msg.points[0].positions.push_back(0.0);
+    msg.points[0].velocities.push_back(0.8);
+    msg.points[0].accelerations.push_back(0.8);
+    msg.joint_names.push_back("ptu_d46_tilt_joint");
+    msg.points[0].positions.push_back(0.5);
+    msg.points[0].velocities.push_back(0.8);
+    msg.points[0].accelerations.push_back(0.8);
+    msg.points[0].time_from_start = ros::Duration(1.0);
+
+    ros::Duration(1.0).sleep();
+
+    ptu_d46_pub.publish(msg);
+```
+
 ### Compiling the software
 We need to tell ROS that we want to generate a new executable file on the CMakeLists.txt file:
 ```
