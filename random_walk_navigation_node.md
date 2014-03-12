@@ -7,6 +7,14 @@ $ roslaunch hratc2014_entry_template navigation.launch
 $ rosrun hratc2014_entry_template random_walk_navigation_node
 ```
 
+Furthermore if you open rviz you should be able to see the obstacles that the navigation stack is getting from the laser:
+```
+$ roscd hratc2014_entry_template
+$ rosrun rviz rviz husky.rviz
+```
+
+![](http://www2.isr.uc.pt/~embedded/events/HRATC2014/Screenshots/rviz_navigation.png)
+
 ### Source code
 We start by creating a `RandomWalk()` class where all the fun will be happening! We have a few callbacks for dealing with the navigation action server plus the action client object itself.
 ```cpp
