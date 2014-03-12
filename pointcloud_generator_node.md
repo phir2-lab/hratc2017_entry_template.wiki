@@ -35,6 +35,10 @@ You should see something like this:
 
 ![](http://www2.isr.uc.pt/~embedded/events/HRATC2014/Screenshots/rviz_pointcloud.png)
 
+In this case the robot was facing some trees:
+
+![](http://www2.isr.uc.pt/~embedded/events/HRATC2014/Screenshots/husky.png)
+
 In this case we are launching not only the example code discusses here, but we are also starting the laser_scan_assembler node, which is what we are using to create a 3D point cloud! Also note how to use the launch file to send parameters to the nodes.
 
 ### Source code
