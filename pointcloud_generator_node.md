@@ -25,6 +25,16 @@ A [launch](http://wiki.ros.org/roslaunch) file allows us to start more than one 
 </launch>
 ```
 
+You can open rviz to see the point cloud being generated.
+```
+roscd hratc2014_entry_template
+rosrun rviz rviz husky.rviz
+```
+
+You should see something like this:
+
+Sreenshot here!
+
 In this case we are launching not only the example code discusses here, but we are also starting the laser_scan_assembler node, which is what we are using to create a 3D point cloud! Also note how to use the launch file to send parameters to the nodes.
 
 ### Source code
