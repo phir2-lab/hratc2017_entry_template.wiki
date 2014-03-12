@@ -1,0 +1,1 @@
+In this example we show how to tell the HRATC 2014 Judge that we found a mine!
