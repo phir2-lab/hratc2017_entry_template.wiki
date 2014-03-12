@@ -80,7 +80,7 @@ Moving the arm is straightforward. Pressing ‘y’ you toggle auto-sweeping on/
 
 Competitors are also required to inform the positions where they believe there is a mine. This can be done by becoming a publisher to the following topic:
 ```python
-pubMine = rospy.Publisher('/HRATC_Framework/set_mine', Pose)
+pubMine = rospy.Publisher('/HRATC_Framework/set_mine', PoseStamped)
 ```
 
 Then, you need to state where you have found a land mine - publishing in this topic for the referee to judge it. In our example this is done as follows:
