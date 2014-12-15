@@ -3,7 +3,7 @@ In this example we show how to read from the metal detector and index the readin
 ### How to run this node?
 With the simulator running:
 
-`$ rosrun hratc2014_entry_template read_metal_detector_node`
+`$ rosrun hratc2015_entry_template read_metal_detector_node`
 
 ### Source code
 In this example we are using a tf::MessageFilter to index the metal detector readings in space on a different referential than that of the message carrying the sensor data. In robotics frame referentials are somewhat of a headache. ROS takes care of that through [tf](http://wiki.ros.org/tf).
