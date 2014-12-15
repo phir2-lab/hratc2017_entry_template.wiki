@@ -3,7 +3,7 @@ In this example we show how to control the pan and tilt module using an action s
 ### How to run this node?
 With the simulator running:
 
-`$ roslaunch hratc2014_entry_node pointcloud_generator.launch`
+`$ roslaunch hratc2015_entry_node pointcloud_generator.launch`
 
 A [launch](http://wiki.ros.org/roslaunch) file allows us to start more than one node at once. If you open the pointcloud_generator.launch file you'll notice that two nodes are being launched:
 ```
@@ -27,7 +27,7 @@ A [launch](http://wiki.ros.org/roslaunch) file allows us to start more than one 
 
 You can open rviz to see the point cloud being generated.
 ```
-roscd hratc2014_entry_template
+roscd hratc2015_entry_template
 rosrun rviz rviz husky.rviz
 ```
 
