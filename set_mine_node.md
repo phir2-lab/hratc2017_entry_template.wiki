@@ -1,9 +1,9 @@
-In this example we show how to tell the HRATC 2014 Judge that we found a mine!
+In this example we show how to tell the HRATC 2015 Judge that we found a mine!
 
 ### How to run this node?
 With the simulator running:
 
-`$ rosrun hratc2014_entry_template set_mine_node _x:=2.19 _y:=1.76`
+`$ rosrun hratc2015_entry_template set_mine_node _x:=2.19 _y:=1.76`
 
 Note that we are using the ROS parameter server to inject coordinates into the node.
 
@@ -51,4 +51,4 @@ $ cd ..
 $ catkin_make
 ```
 
-So now you know how to tell the HRATC 2014 Judge that you found a mine. This is mandatory, otherwise the Judge will not know which minds your algorithm found!
+So now you know how to tell the HRATC 2015 Judge that you found a mine. This is mandatory, otherwise the Judge will not know which minds your algorithm found!
