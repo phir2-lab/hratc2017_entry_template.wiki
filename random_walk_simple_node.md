@@ -3,7 +3,7 @@ In this example a random walk algorithm is implemented. The goal is to demonstra
 ### How to run this node?
 With the simulator running:
 
-`$ rosrun hratc2014_entry_template random_walk_simple_node`
+`$ rosrun hratc2015_entry_template random_walk_simple_node`
 
 ### Source code
 We start by defining a `ros::Publisher` to send velocity commands to the robot and two `ros::Subscriber` for  getting data from the robot's odometry and the laser range finder:
