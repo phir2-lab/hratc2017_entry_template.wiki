@@ -3,7 +3,7 @@ In this example we show how to sweep the arm of the husky using the action serve
 ### How to run this node?
 With the simulator running:
 
-`$ rosrun hratc2014_entry_template sweep_node`
+`$ rosrun hratc2015_entry_template sweep_node`
 
 ### Source code
 We start by subscribing to the action server that controls the pan and tilt module, we will be using a [FollowJointTrajectory](http://docs.ros.org/api/control_msgs/html/action/FollowJointTrajectory.html) action:
