@@ -64,7 +64,7 @@ void RandomWalk::sendNewGoal()
     goal.target_pose.header.frame_id = "/odom";
     goal.target_pose.header.stamp = ros::Time::now();
 
-    srand(time(NULL));
+    srand(time(NULL)); //pseudo random number generator has been passed current time as seed value
 
     double x = (double(rand()) / double(RAND_MAX)) * (max_x_-min_x_) + min_x_;
     double y = (double(rand()) / double(RAND_MAX)) * (max_y_-min_y_) + min_y_;
